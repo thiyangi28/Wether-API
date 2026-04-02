@@ -13,6 +13,18 @@ A modern, responsive weather dashboard that provides real-time weather informati
 * **Modern Tech Stack**: Uses modern JavaScript `fetch` API and template literals for seamless DOM manipulation.
 
 ---
+## 🔑 How to Get Your API Key
+
+To run this project, you need a free API key from **WeatherAPI.com**. Follow these steps:
+
+1.  Go to [WeatherAPI.com](https://www.weatherapi.com/) and click on **Signup**.
+2.  Create a free account using your email.
+3.  Once logged in, go to your **Dashboard**.
+4.  Copy your unique **API Key**.
+5.  Open `app.js` in your project and replace the `apiKey` variable value with your copied key:
+    ```javascript
+    let apiKey = "YOUR_API_KEY_HERE";
+    ```
 
 ## 🛠️ Technology Stack
 
